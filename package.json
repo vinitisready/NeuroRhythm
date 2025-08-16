@@ -1,0 +1,49 @@
+{
+  "name": "neurorhythm-link",
+  "displayName": "NeuroRhythm Link",
+  "description": "Adaptive code review feedback using real-time emotion detection",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "neurorhythm.startSession",
+        "title": "Start NeuroRhythm Session"
+      },
+      {
+        "command": "neurorhythm.stopSession",
+        "title": "Stop NeuroRhythm Session"
+      },
+      {
+        "command": "neurorhythm.showDashboard",
+        "title": "Show NeuroRhythm Dashboard"
+      }
+    ],
+    "views": {
+      "explorer": [
+        {
+          "id": "neurorhythm.dashboard",
+          "name": "NeuroRhythm Dashboard"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.74.0",
+    "@types/node": "16.x",
+    "typescript": "^4.9.4"
+  },
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.10.0",
+    "@tensorflow-models/face-landmarks-detection": "^1.0.2"
+  }
+}
